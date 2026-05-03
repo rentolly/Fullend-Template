@@ -1,0 +1,20 @@
+# Root environment files
+.env
+
+# VS Code workspace settings
+.vscode/
+
+# Python
+__pycache__/
+*.py[co]
+*.egg-info/
+backend/.venv/
+backend/db.sqlite3
+
+# Node / frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.pnpm-store/
+
+# Misc
+.DS_Store
